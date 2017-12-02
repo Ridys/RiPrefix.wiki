@@ -1,4 +1,4 @@
-### Default config is:
+### Default config.yml file is:
 ```yaml
 main:
   mode: 0
