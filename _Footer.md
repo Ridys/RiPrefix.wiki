@@ -1,0 +1,1 @@
+-|- [Home](https://github.com/Ridys/RiPrefix/wiki) -|- [Commands and permissions](https://github.com/Ridys/RiPrefix/wiki/Commands-and-permissions) -|- [Configuration](https://github.com/Ridys/RiPrefix/wiki/Configuration) -|- [Dev. builds](https://ci.dmitry.win/job/RiPrefix/) -|- [Issues and suggestions](https://github.com/Ridys/RiPrefix/issues) -|-
