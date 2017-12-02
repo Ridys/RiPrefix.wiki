@@ -31,3 +31,6 @@ lang:
 * **deleted** - message, when player repeat "/rips me" command
 * **opchange** - message, when console or player successfully writes "/rips set" command
 * **reset** - message, when console or player successfully writes "/rips reset" command
+***
+
+**NOTE: Please use §, not & to pick color in message. This will be fixed in the following updates, sorry.**
