@@ -1,0 +1,14 @@
+![](https://dmitry.win/ridys/riprefix/commands.png)
+***
+
+## Commands list:
+* **/rips** - displays a help page for the plugin.
+* **/rips me [prefix]** - changing the prefix to the player who executed the command
+* **/rips set [player] [prefix]** - changing the [prefix] to the [player]
+* **/rips reset [player]** - reset all [player] prefix settings
+
+## Permissions list:
+* **/rips** - None, available default
+* **/rips me [prefix]** - riprefix.me
+* **/rips set [player] [prefix]** - riprefix.set
+* **/rips reset [player]** - riprefix.reset
