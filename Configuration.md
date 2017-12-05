@@ -9,6 +9,7 @@ lang:
   help_me: "Set prefix for you"
   help_set: "Set prefix for player"
   help_reset: "Reset player prefix"
+  help_reload: "Reload RiPrefix config"
   perm: "You don't have permission to use this command."
   corrupted: "The mode of the plugin is not correct. Check the configuration."
   changed: "§aYour prefix has been successfully changed!"
@@ -25,6 +26,7 @@ lang:
 * **help_me** - description "/rips me" command
 * **help_set** - description "/rips set" command
 * **help_reset** - description "/rips reset" command
+* **help_reload** - description "/rips reload" command
 * **perm** - message, when player do not have permission
 * **corrupted** - message, when "mode" in configuration selected incorrect
 * **changed** - message, when player successfully writes "/rips me" command
