@@ -6,9 +6,11 @@
 * **/rips me [prefix]** - changing the prefix to the player who executed the command
 * **/rips set [player] [prefix]** - changing the [prefix] to the [player]
 * **/rips reset [player]** - reset all [player] prefix settings
+* **/rips reload** - reload plugin
 
 ## Permissions list:
 * **/rips** - None, available default
 * **/rips me [prefix]** - riprefix.me
 * **/rips set [player] [prefix]** - riprefix.set
 * **/rips reset [player]** - riprefix.reset
+* **/rips reload** - riprefix.reload
