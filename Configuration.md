@@ -55,6 +55,8 @@ version: 2
 * **deleted** - message, when player repeat "/rips me" command
 * **opchange** - message, when console or player successfully writes "/rips set" command
 * **reset** - message, when console or player successfully writes "/rips reset" command
+* **forbidden** - message, when a player uses banned words in the prefix
+* **length_check_failed** - message, when the length of the prefix exceeds the specified values in the config
 ***
 
 **NOTE: Please use §, not & to pick color in message. This will be fixed in the following updates, sorry.**
