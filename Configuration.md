@@ -6,6 +6,12 @@ main:
   left-tab-text: "&c["
   right-tab-text: "&c] "
   coloredtags: false
+misc:
+  min-prefix-length: 3
+  max-prefix-length: 16
+  ignore-prefixes:
+    - Admin
+    - Moderator
 lang:
   help_title: "Commands Help"
   help_help: "This help page"
@@ -20,7 +26,9 @@ lang:
   deleted: "§dYour prefix has been removed!"
   opchange: "§dPlayer's prefix has been changed!"
   reset: "§aPlayer's prefix has been reset!"
-version: 1
+  forbidden: "§cThe prefix contains forbidden words."
+  length_check_failed: "§cThe prefix can contain at least 3 characters and not more than 16 characters."
+version: 2
 ```
 ## Main section
 ![RiPrefix_demo](https://dmitry.win/ridys/riprefix/main.gif)
@@ -29,6 +37,10 @@ version: 1
 * **left-tab-text** - adds any additional characters to the prefix **in the tab-list** on the **left** side of the prefix
 * **right-tab-text** - adds any additional characters to the prefix **in the tab-list** on the **right** side of the prefix
 * **coloredtags** - write "true" if plugin ColoredTags is installed. This plugin allows you to set prefixes in tab-list.
+## Misc section 
+* **min-prefix-length** - the number that specifies the minimum number of characters in the prefix.
+* **max-prefix-length** - the number that specifies the maximum number of characters in the prefix.
+* **ignore-prefixes** - blacklist of words that will be blocked in prefixes. This type of check works only in the "/rips me" command.
 ## Language section
 * **help_title** - header in the help page
 * **help_help** - description "/rips" command
