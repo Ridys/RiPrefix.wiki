@@ -20,7 +20,7 @@ lang:
   help_set: "Set prefix for player"
   help_reset: "Reset player prefix"
   help_reload: "Reload RiPrefix config"
-  perm: "You don't have permission to use this command."
+  perm: "§cYou don't have permission to use this command."
   corrupted: "§cERROR: Player not found!"
   changed: "§aYour prefix has been successfully changed!"
   deleted: "§dYour prefix has been removed!"
@@ -28,7 +28,8 @@ lang:
   reset: "§aPlayer's prefix has been reset!"
   forbidden: "§cThe prefix contains forbidden words."
   length_check_failed: "§cThe prefix can contain at least 3 characters and not more than 16 characters."
-version: 2
+  player_only: "§cOnly players can use this"
+version: 3
 ```
 ## Main section
 ![RiPrefix_demo](https://dmitry.win/ridys/riprefix/main.gif)
@@ -57,6 +58,7 @@ version: 2
 * **reset** - message, when console or player successfully writes "/rips reset" command
 * **forbidden** - message, when a player uses banned words in the prefix
 * **length_check_failed** - message, when the length of the prefix exceeds the specified values in the config
+* **player_only** - message, when the console tries to execute a command that is only available to players
 ***
 
 **NOTE: Please use §, not & to pick color in message. This will be fixed in the following updates, sorry.**
